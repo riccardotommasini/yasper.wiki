@@ -66,26 +66,6 @@ public abstract class ObservableWindowAssigner<E> extends Observable implements 
         windowing(arg, ts);
     }
 
-    protected Content<E> tick(long t_e, Window w) {
-        TimeFactory.getEvaluationTimeInstants().add(new TimeInstant(t_e));
-        Content<E> c = null;
-        switch (tick) {
-            case TIME_DRIVEN:
-                if (t_e > time.getAppTime()) {
-                    c = compute(t_e, w);
-                }
-                break;
-            case TUPLE_DRIVEN:
-                c = compute(t_e, w);
-                break;
-            case BATCH_DRIVEN:
-            default:
-                c = compute(t_e, w);
-                break;
-        }
-        return c;
-    }
-
     protected Content<E> setVisible(long t_e, Window w, Content<E> c) {
         log.debug("Report [" + w.getO() + "," + w.getC() + ") with Content " + c + "");
         setChanged();
