@@ -61,7 +61,7 @@ In the SECRET MODEL, the reporting approach is the result of the combination of 
 - PERIODIC, the content is reported with a period *p*
 - NON-EMPTY CONTENT, only non-empty content is reported
 
-To make the reporting extensible, we defined the ReportingStrategy as an interface to be implemented, and we included the aforementioned one.
+To make the reporting extensible, we defined the ```ReportingStrategy``` as an interface, and we included the aforementioned one.
 
 ```java
 /**
@@ -113,7 +113,7 @@ public interface WindowOperator {
 In **Yasper**, the ```WindowOperator ``` interface can be used to collect this declarative definition. It is worth to note that ```WindowOperator ``` is more generic than RSP-QL one.
 Indeed, the specification remains internal to the operator definition, and its application to a stream is captured in the homonyms method, where a ```WindowAssigner ``` is instantiated. 
 
-NB: the ```WindowOperator ``` apply method requires a ```RegisteredStream ```, more details about it can be found here
+NB: the ```WindowOperator ``` apply method requires a ```RegisteredStream ```, more details about it can be found [here](https://github.com/riccardotommasini/yasper/wiki/Stream-Package)
 
 
 ### Window Assigner
