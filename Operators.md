@@ -1,4 +1,30 @@
-## Stream To Relation - cfr. [windowing](https://github.com/riccardotommasini/yasper/wiki/Windowing) and [csparql windowing](https://github.com/riccardotommasini/yasper/wiki/Implementing-CSPARQL-Windowing)
+## Stream To Relation - cfr [windowing](https://github.com/riccardotommasini/yasper/wiki/Windowing) and [csparql windowing](https://github.com/riccardotommasini/yasper/wiki/Implementing-CSPARQL-
+
+-  WindowOperator
+-  WindowAssigner
+
+## Relation To Relation - cfr [querying](https://github.com/riccardotommasini/yasper/wiki/Querying)
+
+## Execution - cfr [sds](https://github.com/riccardotommasini/yasper/wiki/RSP-QL-Package)
+
+```java
+public interface ContinuousQueryExecution extends Observer {
+
+    InstantaneousResult eval(long ts);
+
+    ContinuousQuery getContinuousQuery();
+
+    String getQueryID();
+
+    SDS getSDS();
+
+    void add(QueryResultFormatter o);
+
+    void remove(QueryResultFormatter o);
+
+
+}```
+
 
 ## Relation To Stream 
 
@@ -55,7 +81,6 @@ public abstract class InstantaneousResult implements Result {
 }
 ```
 
-## Relation To Relation - cfr [querying](https://github.com/riccardotommasini/yasper/wiki/Querying)
 
 
 
