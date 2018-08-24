@@ -96,7 +96,7 @@ public interface Window {
 ```
 ### Window Operator
 
-A window operator is the declarative specification that provides the necessary information for defining windows.
+A window operator is a declarative specification that provides the necessary information for defining windows.
 In RSP-QL, a window operator is defined by the triple *(a,b,t0)*, where a=window width, b=sliding parameter, t0 is the initial window point.
 
 ```java
@@ -113,10 +113,12 @@ public interface WindowOperator {
 In **Yasper**, the ```WindowOperator ``` interface can be used to collect this declarative definition. It is worth to note that ```WindowOperator ``` is more generic than RSP-QL one.
 Indeed, the specification remains internal to the operator definition, and its application to a stream is captured in the homonyms method, where a ```WindowAssigner ``` is instantiated. 
 
-NB: the ```WindowOperator ``` apply method requires a ```RegisteredStream ```, more details about it can be found [here](https://github.com/riccardotommasini/yasper/wiki/Stream-Package)
-
+NB: the ```WindowOperator ``` apply method requires a ```RegisteredStream ```, more details about it can be found [here](https://github.com/riccardotommasini/yasper/wiki/Stream-Package).
 
 ### Window Assigner
 
-An Example Implementing Window Operator and Window Assigner for the C-SPARQL can be found [here](https://github.com/riccardotommasini/yasper/wiki/Implementing-CSPARQL-Windowing).
+The ```WindowAssigner ``` is the component that implements the windowing logic evaluating the four functional definition presented in the SECRET MODEL as well as in RSP-QL for RDF Streams.
 
+I.E. the ```WindowAssigner``` receives the data from the streams, assigned each element to one or more windows, evaluating the scope w.r.t. the ```Tick```, checks whether is necessary to report w.r.t the ```Report``` implementation and, if necessary, signals the need to for the ```Content``` evaluation.
+
+An Example Implementing Window Operator and Window Assigner for the C-SPARQL can be found [here](https://github.com/riccardotommasini/yasper/wiki/Implementing-CSPARQL-Windowing).
