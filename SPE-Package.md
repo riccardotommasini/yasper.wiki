@@ -75,3 +75,5 @@ public class OnWindowClose implements ReportingStrategy {
     }
 }
 ```
+
+![](https://raw.githubusercontent.com/riccardotommasini/yasper/docs/diagrams/Report.png)
