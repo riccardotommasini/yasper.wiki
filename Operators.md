@@ -55,6 +55,7 @@ public abstract class InstantaneousResult implements Result {
 }
 ```
 
-## Relation To Relation 
+## Relation To Relation - cfr [querying](https://github.com/riccardotommasini/yasper/wiki/Querying)
+
 
 
