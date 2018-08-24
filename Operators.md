@@ -1,4 +1,4 @@
-## Stream To Relation - cfr [windowing](https://github.com/riccardotommasini/yasper/wiki/Windowing) and [csparql windowing](https://github.com/riccardotommasini/yasper/wiki/Implementing-CSPARQL-
+## Stream To Relation - cfr [windowing](https://github.com/riccardotommasini/yasper/wiki/Windowing) and [csparql windowing](https://github.com/riccardotommasini/yasper/wiki/Implementing-CSPARQL-Windowing)
 
 -  WindowOperator
 -  WindowAssigner
@@ -23,7 +23,8 @@ public interface ContinuousQueryExecution extends Observer {
     void remove(QueryResultFormatter o);
 
 
-}```
+}
+```
 
 
 ## Relation To Stream 
