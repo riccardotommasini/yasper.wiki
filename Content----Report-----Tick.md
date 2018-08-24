@@ -115,3 +115,6 @@ public class TickerImpl<E> implements Ticker<E> {
     }
 } 
 ```
+## Scope
+
+Scope is not reified yet, working in progress.
