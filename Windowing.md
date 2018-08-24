@@ -18,13 +18,13 @@ A window operator is a declarative specification that provides the necessary inf
 In RSP-QL, a window operator is defined by the triple *(a,b,t0)*, where a=window width, b=sliding parameter, t0 is the initial window point.
 
 ```java
-public interface WindowOperator {
+public interface WindowOperator<E> {
 
     String iri();
 
     boolean named();
 
-    WindowAssigner apply(RegisteredStream s);
+    WindowAssigner<E> apply(RegisteredStream<E> s);
 }
 ```
 
@@ -44,7 +44,7 @@ In **Yasper**, and abstract ```WindowAssigner```  that extends ```java.util.Obse
 - ```windowing``` which implements the actual windowing algorithm;
 - ```compute``` which calculates the ```Content```.
 
-Notably, ```WindowAssigner``` is a parametric interface. It is up the the developer to specify the type of the data that flows within the assigner, which is generically data-type agnostic (RDF Graphs, Triples, JSON Documents or Tuples).
+Notably, ```WindowAssigner``` is a parametric interface. It is up the developer to specify the type of the data that flows within the assigner, which is generically data-type agnostic (RDF Graphs, Triples, JSON Documents or Tuples).
  
 
 ```java
