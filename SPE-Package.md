@@ -38,4 +38,7 @@ public class ContentGraph implements Content<Graph> {
 }
 ```
 
-###
+## Report
+
+This package is used to describe the reporting approach adopted by a given SPE.
+
